@@ -1,1 +1,30 @@
-body { margin: 0; font-family: system-ui, sans-serif; background-color: #f8fafc; color: #0f172a; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.5;
+}
+
+/* Clear highlight ring when navigating with the Tab key */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Keep table cells readable on narrow phone screens */
+th,
+td {
+  min-width: 130px;
+  vertical-align: top;
+}

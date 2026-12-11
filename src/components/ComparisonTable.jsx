@@ -25,7 +25,11 @@ export default function ComparisonTable({ projects }) {
           {projects.map((proj) => (
             <tr key={proj.id}>
               <td>
-                <Link to={`/project/${proj.id}`} style={{ fontWeight: 'bold', color: '#2563eb' }}>
+                <Link
+                  to={`/project/${proj.id}`}
+                  state={{ project: proj }}
+                  style={{ fontWeight: 'bold', color: '#2563eb' }}
+                >
                   {proj.title}
                 </Link>
                 <div style={{ fontSize: '0.85rem', color: '#475569' }}>{proj.tagline}</div>
