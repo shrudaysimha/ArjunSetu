@@ -1,0 +1,741 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "Arjun Setu - Phase 1 Curated Project Dataset",
+  "created_by": "Member 4 - Product, Data and Quality",
+  "handover_target": "Member 3 (AI and Data Pipeline)",
+  "total_projects": 12,
+  "projects": [
+    {
+      "id": "proj-01",
+      "name": "Smart Study Planner",
+      "github_url": "https://github.com/yashlanke44/Smart-Study-Planner",
+      "license": "MIT",
+      "problem_statement": "Students need a simple way to organize academic tasks and maintain consistent study streaks.",
+      "solution": "A minimal full-stack web application built with Flask and SQLite for organizing academic life, managing tasks, and tracking study streaks.",
+      "technologies": ["Python 3.10+", "Flask", "Flask-SQLAlchemy", "SQLite", "Jinja2", "Vanilla JS", "CSS3"],
+      "features": ["Task management", "Study streak tracking", "Environment variable configuration (SECRET_KEY, JWT_SECRET_KEY)", "Quick-start pip install setup"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Present",
+          "supporting_source_text": "README documents JWT_SECRET_KEY environment variable configuration.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Tech Stack lists Flask-SQLAlchemy and SQLite.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Present",
+          "supporting_source_text": "README includes environment variable configuration and quick-start pip install commands.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "Explicitly licensed under the MIT License.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-02",
+      "name": "Student Study Planner Web App",
+      "github_url": "https://github.com/Bheki0987/student-study-planner-web-app",
+      "license": "MIT",
+      "problem_statement": "Students struggle to track academic progress, schedule events, and manage study time effectively.",
+      "solution": "A MERN-style web application with an interactive calendar, Pomodoro-style study timers, and visual progress charts.",
+      "technologies": ["Node.js", "Express", "MongoDB", "Chart.js"],
+      "features": ["Interactive calendar", "Color-coded priorities", "Pomodoro-style study timers with analytics", "Visual progress charts via Chart.js", "API Documentation section"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Built with Node.js, Express, and MongoDB.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Present",
+          "supporting_source_text": "README includes a dedicated API Documentation section.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Present",
+          "supporting_source_text": "README has separate sections for Installation, Configuration, and Usage.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "Distributed under the MIT License.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-03",
+      "name": "Smart Study Planner with Reminder System",
+      "github_url": "https://github.com/Kartavya204/Smart-study-planner-with-reminder-system",
+      "license": "MIT",
+      "problem_statement": "Students want a lightweight study planner that works immediately without complex backend setup.",
+      "solution": "A client-side study planning web app using Tailwind CSS and browser localStorage.",
+      "technologies": ["HTML", "Tailwind CSS", "Vanilla JS", "localStorage"],
+      "features": ["Client-side study planning", "Dark mode toggle", "Glassmorphism cards", "Contribution guidelines"],
+      "limitations": "No backend persistence; relies on browser localStorage (documented as requiring no backend setup).",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Missing",
+          "supporting_source_text": "Client-side application requiring no backend setup.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Missing",
+          "supporting_source_text": "Explicitly requires no backend setup and leverages browser localStorage instead of a database.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Missing",
+          "supporting_source_text": "Explicitly client-side with no backend.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Present",
+          "supporting_source_text": "Quick Start instructions on how to run locally or via Live Server.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "MIT License.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-04",
+      "name": "Smart-AI-Resume-Analyzer",
+      "github_url": "https://github.com/Hunterdii/Smart-AI-Resume-Analyzer",
+      "license": "MIT",
+      "problem_statement": "Job applicants struggle to optimize resumes for Applicant Tracking Systems (ATS) and specific job roles.",
+      "solution": "A Streamlit-based AI tool that analyzes resume structure for ATS friendliness, generates templates, and compares CVs against target roles.",
+      "technologies": ["Python", "Streamlit", "NLP", "LLMs"],
+      "features": ["ATS-friendly structural formatting analysis", "Professional template generation", "AI-driven CV-to-role comparison"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Present",
+          "supporting_source_text": "Uses NLP / LLMs for AI-driven CV optimization.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: MIT.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-05",
+      "name": "Resume-Screening-RAG-Pipeline",
+      "github_url": "https://github.com/Hungreeee/Resume-Screening-RAG-Pipeline",
+      "license": "Apache-2.0",
+      "problem_statement": "Recruiters struggle to scale resume screening against complex, unstructured job descriptions.",
+      "solution": "An LLM chatbot Proof of Concept using adaptive hybrid retrieval and vector search to match candidates with job descriptions.",
+      "technologies": ["Python", "LangChain", "OpenAI/LLMs", "Vector Stores"],
+      "features": ["Adaptive hybrid retrieval", "Vector search", "LLM chatbot for candidate-JD matching"],
+      "limitations": "Documented as a Proof of Concept (PoC).",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Uses Vector Stores for retrieval.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Present",
+          "supporting_source_text": "Implements an LLM chatbot with LangChain and vector search.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: Apache-2.0.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-06",
+      "name": "AI-Resume-Analyzer-RAG",
+      "github_url": "https://github.com/Priyanshu-Patidar/AI-Resume-Analyzer-RAG",
+      "license": "Not stated",
+      "problem_statement": "Candidates need deep ATS scoring, skill-gap evaluation, and interview preparation tailored to a job description.",
+      "solution": "A full-stack FastAPI and React application powered by LangChain, FAISS, and Google Gemini with an embedded RAG chatbot.",
+      "technologies": ["FastAPI", "React", "LangChain", "FAISS", "Google Gemini", "Tailwind CSS"],
+      "features": ["ATS scoring", "Automated skill-gap evaluation", "Resume-to-JD matching", "Interview question generation", "Embedded RAG chatbot with memory"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Uses FAISS vector store.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Present",
+          "supporting_source_text": "Built with FastAPI backend serving a React frontend.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Present",
+          "supporting_source_text": "Uses LangChain, FAISS, and Google Gemini for RAG and skill-gap evaluation.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Not stated",
+          "supporting_source_text": "License not stated in inspected summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-07",
+      "name": "Trackly App",
+      "github_url": "https://github.com/cyberamxn/trackly-app",
+      "license": "MIT",
+      "problem_statement": "Users juggle separate apps for expenses, habits, tasks, and notes.",
+      "solution": "An all-in-one offline-first Life Tracker PWA built with Next.js, Supabase, and Tailwind CSS.",
+      "technologies": ["Next.js", "React", "Supabase", "Tailwind CSS", "PWA"],
+      "features": ["Offline-first PWA", "Split bills and expense logs", "Habit and task tracking", "Built-in AI assistant", "Row-Level Security (RLS) setup guide"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Present",
+          "supporting_source_text": "Includes Supabase Row-Level Security (RLS) setup guides in the README.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Uses Supabase for backend persistence.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Present",
+          "supporting_source_text": "Features a built-in AI assistant.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Present",
+          "supporting_source_text": "Includes Row-Level Security (RLS) setup guides in the README.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: MIT.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Present",
+          "supporting_source_text": "Offline-first PWA architecture.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-08",
+      "name": "Habitrack",
+      "github_url": "https://github.com/domhhv/habitrack",
+      "license": "MIT",
+      "problem_statement": "Users need a clean calendar-centric interface to log and maintain daily habits.",
+      "solution": "A React + Vite habit tracker calendar app backed by Supabase Auth and Storage.",
+      "technologies": ["React", "Vite", "Tailwind CSS", "Supabase", "Zustand"],
+      "features": ["Calendar-centric habit logging", "Supabase user sessions", "React Aria accessible UI components"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Present",
+          "supporting_source_text": "Backed by Supabase Auth and user sessions.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Uses Supabase (Auth & Storage).",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: MIT.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-09",
+      "name": "NoteMD",
+      "github_url": "https://github.com/its-ammu/notemd",
+      "license": "MIT",
+      "problem_statement": "Users want a cross-platform Markdown notebook with weekly trackers and daily dashboards.",
+      "solution": "A React and Vite productivity notebook synced via Supabase with optional Tauri desktop/iOS shells.",
+      "technologies": ["React", "Vite", "Tauri", "Supabase"],
+      "features": ["Markdown-based note-taking", "Weekly trackers", "Daily dashboard overview", "Cross-platform sync via Supabase"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Syncs across platforms via Supabase.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: MIT.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Present",
+          "supporting_source_text": "Includes optional Tauri desktop/iOS shells.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-10",
+      "name": "Daily Expenses Tracker",
+      "github_url": "https://github.com/Usmansagemode/daily-expenses-tracker",
+      "license": "MIT",
+      "problem_statement": "Individuals need a structured way to track daily spending, import bank statements, and monitor loans/savings.",
+      "solution": "A Next.js and Supabase financial tracker with spending charts and CSV/PDF statement imports.",
+      "technologies": ["Next.js", "React", "Tailwind CSS", "Supabase", "shadcn/ui"],
+      "features": ["Daily spending charts", "CSV/PDF statement imports", "Budget categories", "Loans and savings tracking"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Uses Supabase.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: MIT.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-11",
+      "name": "HabitSync",
+      "github_url": "https://github.com/opensourcepod/habitSync",
+      "license": "MIT",
+      "problem_statement": "Habit trackers often feel repetitive and lack motivating feedback.",
+      "solution": "A gamified habit tracker with 32-bit pixel aesthetics, XP systems, and a companion pet that evolves as habits are completed.",
+      "technologies": ["React", "Vite", "TypeScript", "Express", "Supabase (PostgreSQL)"],
+      "features": ["XP systems", "Streak building", "Retro dashboard", "Evolving companion pet"],
+      "limitations": "Not stated in inspected README summary.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Present",
+          "supporting_source_text": "Uses Supabase (PostgreSQL).",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Present",
+          "supporting_source_text": "Includes an Express backend.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "License: MIT.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    },
+    {
+      "id": "proj-12",
+      "name": "Flashcard-App",
+      "github_url": "https://github.com/sim-ps/Flashcard-App",
+      "license": "MIT",
+      "problem_statement": "Students need an interactive way to create, filter, shuffle, and master study flashcards.",
+      "solution": "A React and Vite flashcard application using Tailwind CSS and LocalStorage for interactive studying.",
+      "technologies": ["React", "Vite", "Tailwind CSS", "LocalStorage"],
+      "features": ["Create and filter flashcards by category", "Shuffle cards", "Track mastery", "Responsive design"],
+      "limitations": "Uses browser LocalStorage rather than a backend database.",
+      "checklist_verification": {
+        "authentication": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "database_persistence": {
+          "status": "Missing",
+          "supporting_source_text": "Uses LocalStorage for persistence instead of a database.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "api_endpoints": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "ai_or_nlp_integration": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "setup_documentation": {
+          "status": "Present",
+          "supporting_source_text": "Standard React/Vite setup instructions.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "automated_tests": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "license_file": {
+          "status": "Present",
+          "supporting_source_text": "MIT License.",
+          "ai_label": null,
+          "ai_label_verified": false
+        },
+        "deployment_or_pwa": {
+          "status": "Not stated",
+          "supporting_source_text": "Not mentioned in inspected README summary.",
+          "ai_label": null,
+          "ai_label_verified": false
+        }
+      }
+    }
+  ]
+}

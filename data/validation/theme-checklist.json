@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "owner": "Member 4 - Product, Data and Quality",
+  "purpose": "Measurable feature checklist for evaluating student and open-source projects in Arjun Setu. Handed over to Member 3 for AI labelling and gap detection.",
+  "label_rules": {
+    "Present": "Feature is explicitly documented in the repository README or source.",
+    "Missing": "Feature is explicitly stated as absent, unsupported, or a known limitation (must have supporting evidence).",
+    "Not stated": "Feature is not mentioned in the inspected README/summary. NEVER interpret 'Not stated' as 'Missing'."
+  },
+  "checklist": [
+    {
+      "id": "authentication",
+      "name": "User Authentication",
+      "description": "Supports user sign-up, login, or session-based access control (e.g., JWT, Supabase Auth, OAuth)."
+    },
+    {
+      "id": "database_persistence",
+      "name": "Database Persistence",
+      "description": "Stores user or application data in a persistent database (e.g., PostgreSQL, Supabase, MongoDB, SQLite) rather than only in-memory or browser localStorage."
+    },
+    {
+      "id": "api_endpoints",
+      "name": "Backend API / Endpoints",
+      "description": "Exposes documented REST, GraphQL, or RPC endpoints for client-server communication."
+    },
+    {
+      "id": "ai_or_nlp_integration",
+      "name": "AI / NLP Integration",
+      "description": "Uses LLMs, RAG, embeddings, or NLP models for analysis, recommendations, or automation."
+    },
+    {
+      "id": "setup_documentation",
+      "name": "Setup & Installation Guide",
+      "description": "Provides clear step-by-step instructions to install dependencies and run the project locally."
+    },
+    {
+      "id": "automated_tests",
+      "name": "Automated Testing",
+      "description": "Documents unit, integration, or end-to-end tests in the README."
+    },
+    {
+      "id": "license_file",
+      "name": "Open-Source License",
+      "description": "Explicitly specifies an open-source license (e.g., MIT, Apache-2.0)."
+    },
+    {
+      "id": "deployment_or_pwa",
+      "name": "Deployment / Offline Support",
+      "description": "Documents live deployment, Docker, desktop/mobile packaging, or PWA offline support."
+    }
+  ]
+}
