@@ -1,0 +1,46 @@
+[
+  {
+    "id": "proj-101",
+    "title": "EcoRoute AI",
+    "theme": "Sustainability",
+    "tagline": "Carbon-footprint tracker for daily bus and metro commuters",
+    "source_url": "https://github.com/example/ecoroute-ai",
+    "tech_stack": ["React", "Python", "Google Maps API"],
+    "what_it_built": "Calculates CO2 saved per trip and awards green points.",
+    "what_it_missed": "No offline caching; app crashes when GPS drops inside tunnels.",
+    "scalability_notes": null
+  },
+  {
+    "id": "proj-102",
+    "title": "MedChain Vault",
+    "theme": "Healthcare",
+    "tagline": "Blockchain storage for patient prescriptions",
+    "source_url": "https://devfolio.co/projects/medchain-vault-example",
+    "tech_stack": ["Solidity", "Next.js", "IPFS"],
+    "what_it_built": "Uploads encrypted prescription PDFs to decentralized storage.",
+    "what_it_missed": "Requires setting up a crypto wallet; unusable for elderly patients.",
+    "scalability_notes": "High transaction fees during peak network hours."
+  },
+  {
+    "id": "proj-103",
+    "title": "AgriSense Drone",
+    "theme": "Smart Agriculture",
+    "tagline": "Crop disease detection from drone photos",
+    "source_url": "https://github.com/example/agrisense-drone",
+    "tech_stack": ["TensorFlow", "Flask"],
+    "what_it_built": "Detects leaf blight from uploaded aerial images with 84% accuracy.",
+    "what_it_missed": null,
+    "scalability_notes": "Only trained on tomato crops; lacks regional language voice alerts."
+  },
+  {
+    "id": "proj-104",
+    "title": "CampusSwap",
+    "theme": "EdTech & Campus",
+    "tagline": "Peer-to-peer used textbook marketplace for students",
+    "source_url": "https://github.com/example/campusswap",
+    "tech_stack": ["HTML", "CSS", "Firebase"],
+    "what_it_built": "Lets students list old semester books with campus pickup spots.",
+    "what_it_missed": "No college email verification, leading to spam listings.",
+    "scalability_notes": null
+  }
+]
