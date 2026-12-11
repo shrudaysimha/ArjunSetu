@@ -1,0 +1,33 @@
+{
+  "name": "coderrush-hackathon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shrudaysimha/ArjunSetu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shrudaysimha/ArjunSetu/issues"
+  },
+  "homepage": "https://github.com/shrudaysimha/ArjunSetu#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@sentry/react": "^11.27.0"
+  }
+}

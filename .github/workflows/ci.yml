@@ -1,0 +1,46 @@
+name: Arjun Setu Quality CI
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  quality-checks:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies (when package.json exists)
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          elif [ -f package.json ]; then
+            npm install
+          else
+            echo "No package.json found yet; skipping npm install."
+          fi
+
+      - name: Run Vitest unit & integration tests
+        run: |
+          if [ -f package.json ]; then
+            npx vitest run
+          else
+            echo "package.json not present yet; waiting for Member 1/3 app setup."
+          fi
+
+      - name: Install Playwright browsers & run E2E tests
+        run: |
+          if [ -f package.json ]; then
+            npx playwright install --with-deps chromium
+            npx playwright test
+          else
+            echo "package.json not present yet; skipping Playwright until app exists."
+          fi
